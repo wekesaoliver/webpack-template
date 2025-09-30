@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- fruits -->
+     <!-- data-trigger="click" or "hover" lets you choose how it opens, without changing JS. -->
+    <div class="dropdown" data-dropdown data-trigger="click">
+        <button class="dropdown_button">Fruits</button>
+        <ul class="dropdown_menu">
+            <li class="dropdown_item"><a href="#">Apple</a></li>
+            <li class="dropdown_item"><a href="#">Banana</a></li>
+            <li class="dropdown_item"><a href="#">Cherry</a></li>
+        </ul>
+
+    </div>
+
+    <!-- //colors -->
+     <div class="dropdown" data-dropdown data-trigger="hover">
+        <button class="dropdown_button">Colors</button>
+        <ul class="dropdown_menu">
+            <li class="dropdown_item"><a href="#">Red</a></li>
+            <li class="dropdown_item"><a href="#">Blue</a></li>
+            <li class="dropdown_item"><a href="#">Green</a></li>
+        </ul>
+    </div>
+    <div class="corousel">
+        <div class="corousel_track">
+            <div class="corousel_slide"><img src="a.jpg" alt="slide 1"></div>
+            <div class="corousel_slide"><img src="b.jpg" alt="slide 2"></div>
+            <div class="corousel_slide"><img src="c.jpeg" alt="slide 3"></div>
+            <div class="corousel_slide"><img src="d.jpg" alt="slide 4"></div>
+            <div class="corousel_slide"><img src="e.jpg" alt="slide 5"></div>
+            <div class="corousel_slide"><img src="g.jpg" alt="slide 6"></div>
+        </div>
+
+        <button class="corousel_button corousel_button_previous" aria-label="Previous slide"><</button>
+        <button class="corousel_button corousel_button_next" aria-label="Next slide">></button>
+
+        <div class="corousel_dots" aria-label="Slide navigation">
+
+        </div>
+    </div>
+
+</body>
+</html>
